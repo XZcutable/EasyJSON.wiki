@@ -51,7 +51,7 @@ To demonstrate its usage, consider the following JSON file taken from Minecraft:
 Assuming the file name is blocks.json, the code to read it would look something like this:
 ```java
 JSonReader reader = new JSonReader(new File("block.json"));
-JSonObject json = reader.read();
+JSonObject json = reader.readObject();
 ```
 The [JSonObject](https://github.com/Z-Doctor/EasyJSON/wiki/Home#jsonobjects) would hold a string under the key "parent" and a [JSonArray](https://github.com/Z-Doctor/EasyJSON/wiki/Home#jsonarrays) under "elements".
 
@@ -93,4 +93,4 @@ JSonArrays are ArrayList with JSonValues, so you can iterate over them like you 
 
 # Misc
 
-EasyJSON is very flexible with new lines and white space and ignores them unless they are in a quote. Because of that multilined quotes are supported but everything until the end quote will be used. There are some rudimentary safeguards against an invalid JSON formats as well.
+EasyJSON is very flexible with new lines and white space and ignores them unless they are in a quote. Because of that multi-lined quotes are supported but everything until the end quote will be used. There are some rudimentary safeguards against an invalid JSON format as well.
