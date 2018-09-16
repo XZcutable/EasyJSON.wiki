@@ -4,8 +4,8 @@ Welcome to the EasyJSON wiki!
 - [How to Use](https://github.com/Z-Doctor/EasyJSON/wiki/Home#how-to-use)
 - [Retrieving Known Values](https://github.com/Z-Doctor/EasyJSON/wiki/Home#retrieving-known-values)
 - [Retrieving Unknown Values](https://github.com/Z-Doctor/EasyJSON/wiki/Home#retrieving-unknown-values)
-- [JSonObject](https://github.com/Z-Doctor/EasyJSON/wiki/Home#jsonarray)
-- [JSonArray](https://github.com/Z-Doctor/EasyJSON/wiki/Home#jsonarray)
+- [JSonObject](https://github.com/Z-Doctor/EasyJSON/wiki/Home#jsonobjects)
+- [JSonArray](https://github.com/Z-Doctor/EasyJSON/wiki/Home#jsonarrays)
 
 # How to Use
 
