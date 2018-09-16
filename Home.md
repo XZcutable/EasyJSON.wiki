@@ -88,3 +88,7 @@ JsonObjects are HashMaps, so you can iterate over them like you would a HashMap.
 # JSonArrays
 
 JSonArrays are ArrayList with JSonValues, so you can iterate over them like you would an ArrayList.
+
+# Misc
+
+EasyJSON is very flexible with new lines and white space and ignores them unless they are in a quote. Because of that multilined quotes are supported but everything until the end quote will be used. There are some rudimentary safeguards against an invalid JSON formats as well.
