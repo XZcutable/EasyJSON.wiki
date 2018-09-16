@@ -69,7 +69,7 @@ JSonObject json = reader.read();
 String parent = json.getString("parent");
 JSonArray elements = json.getArray("elements");
 ```
-replace getString or getArray with getBoolean, getNumber, getDecimal or getObject depending on need
+replace **getString** or **getArray** with **getBoolean**, **getNumber**, **getDecimal** or **getObject** depending on need
 
 # Retrieving Unknown Values
 
