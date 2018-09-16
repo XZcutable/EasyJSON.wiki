@@ -4,6 +4,8 @@ Welcome to the EasyJSON wiki!
 - [How to Use](https://github.com/Z-Doctor/EasyJSON/wiki/Home#how-to-use)
 - [Retrieving Known Values](https://github.com/Z-Doctor/EasyJSON/wiki/Home#retrieving-known-values)
 - [Retrieving Unknown Values](https://github.com/Z-Doctor/EasyJSON/wiki/Home#retrieving-unknown-values)
+- [JSonObject](https://github.com/Z-Doctor/EasyJSON/wiki/Home#jsonarray)
+- [JSonArray](https://github.com/Z-Doctor/EasyJSON/wiki/Home#jsonarray)
 
 # How to Use
 
@@ -79,6 +81,10 @@ String parent;
 if(value.getType() == ValueType.STRING)
   parent = (String) value.getValue();
 ```
-# Iterating over JSonObjects
+# JSonObjects
 
-Since JSonObject is a HashMap you can iterate over them like you would a HashMap.
+JsonObjects are HashMaps, so you can iterate over them like you would a HashMap. Their values are JSonValues.
+
+#JSonArrays
+
+JSonArrays are ArrayList with JSonValues, so you can iterate over them like you would an ArrayList.
