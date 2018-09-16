@@ -85,6 +85,6 @@ if(value.getType() == ValueType.STRING)
 
 JsonObjects are HashMaps, so you can iterate over them like you would a HashMap. Their values are JSonValues.
 
-#JSonArrays
+# JSonArrays
 
 JSonArrays are ArrayList with JSonValues, so you can iterate over them like you would an ArrayList.
