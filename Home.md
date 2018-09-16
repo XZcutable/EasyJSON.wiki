@@ -51,7 +51,7 @@ Assuming the file name is blocks.json, the code to read it would look something 
 JSonReader reader = new JSonReader(new File("block.json"));
 JSonObject json = reader.read();
 ```
-The [JSonObject](https://github.com/Z-Doctor/EasyJSON/How-to-Use#JSonObject) would hold a string under the key "parent" and a [JSonArray](https://github.com/Z-Doctor/EasyJSON/How-to-Use#JSonArray) under "elements".
+The [JSonObject](https://github.com/Z-Doctor/EasyJSON/wiki/Home#jsonobjects) would hold a string under the key "parent" and a [JSonArray](https://github.com/Z-Doctor/EasyJSON/wiki/Home#jsonarrays) under "elements".
 
 # JSonValues
 
