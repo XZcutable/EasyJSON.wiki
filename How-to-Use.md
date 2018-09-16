@@ -35,7 +35,7 @@ To demonstrate its usuage, consider the following JSON file taken from Minecraft
 }
 ```
 
-Assuming it is in a file name blocks.json, the code to read it would look something like this:
+Assuming the file name is blocks.json, the code to read it would look something like this:
 ```java
 JSonReader reader = new JSonReader(new File("block.json"));
 JSonObject json = reader.read();
