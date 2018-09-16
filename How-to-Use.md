@@ -46,7 +46,7 @@ The [JSonObject](https://github.com/Z-Doctor/EasyJSON/How-to-Use#JSonObject) wou
 
 Like JSON, there are several types of values: string, number, boolean, null, JSON object and JSON Array. A JSonValue holds a variable of an enum of JSonType along with a getter. This can be used to see what type of data it is. This is talked about more in [Retrieving Unknown Values](https://github.com/Z-Doctor/EasyJSON/How-to-Use#Retrieving-Unknown-Values).
 
-# Retrieving Know Values
+# Retrieving Known Values
 
 Retrieving values is trivial, regardless of if you know what type of data they are.
 
@@ -58,3 +58,18 @@ JSonObject json = reader.read();
 String parent = json.getString("parent");
 JSonArray elements = json.getArray("elements");
 ```
+replace getString or getArray with getBoolean, getNumber, getDecimal or getObject depending on need
+
+# Retrieving Unknown Values
+
+As mentioned before, JSonValues have an enum that has their type. In that case, you could implement a switch to get its value and either call the appropriate method or case it yourself. In this example we'll use an if statement.
+
+```java
+JSonValue<?> value = json.get("parent");
+String parent;
+if(value.getType() == ValueType.STRING)
+  parent = (String) value.getValue();
+```
+# Iterating over JSonObjects
+
+Since JSonObject is a HashMap you can iterate over them like you would a HashMap.
