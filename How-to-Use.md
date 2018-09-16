@@ -11,11 +11,11 @@ JSonReader reader = new JSonReader(jsonFile);
 JSonObject json = reader.read();
 ```
 
-From there, a JSonObject is a HashMap with its keys being strings and its values being [JSonValues](https://github.com/Z-Doctor/EasyJSON/JSonValues).
+From there, a JSonObject is a HashMap with its keys being strings and its values being [JSonValues](https://github.com/Z-Doctor/EasyJSON/How-to-Use#JSonValues).
 
 And that's all. No need to look iterate through the JSON, EasyJSON parses the data itself.
 
-To demonstrate its usuage, consider the following JSON file taken from Minecraft:
+To demonstrate its usage, consider the following JSON file taken from Minecraft:
 ```javascript
 {
     "parent": "block/block",
@@ -40,9 +40,15 @@ Assuming the file name is blocks.json, the code to read it would look something 
 JSonReader reader = new JSonReader(new File("block.json"));
 JSonObject json = reader.read();
 ```
-The [JSonObject](https://github.com/Z-Doctor/EasyJSON/JSonObject) would hold a string under the key "parent" and a [JSonArray](https://github.com/Z-Doctor/EasyJSON/JSonArray) under "elements".
+The [JSonObject](https://github.com/Z-Doctor/EasyJSON/How-to-Use#JSonObject) would hold a string under the key "parent" and a [JSonArray](https://github.com/Z-Doctor/EasyJSON/How-to-Use#JSonArray) under "elements".
 
-Retrieving these values is trivial, regardless of if you know what type of data they are.
+# JSonValues
+
+Like JSON, there are several types of values: string, number, boolean, null, JSON object and JSON Array. A JSonValue holds a variable of an enum of JSonType along with a getter. This can be used to see what type of data it is. This is talked about more in [Retrieving Unknown Values](https://github.com/Z-Doctor/EasyJSON/How-to-Use#Retrieving-Unknown-Values).
+
+# Retrieving Know Values
+
+Retrieving values is trivial, regardless of if you know what type of data they are.
 
 Assuming we know these data types, we would:
 ```java
@@ -52,4 +58,3 @@ JSonObject json = reader.read();
 String parent = json.getString("parent");
 JSonArray elements = json.getArray("elements");
 ```
-It is slightly different if you do not know their data type, but that is covered [here]().
