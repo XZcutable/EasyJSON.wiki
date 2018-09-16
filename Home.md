@@ -15,14 +15,16 @@ There are several JSON based classes, but the one that you will need to use Easy
 JSonReader reader = new JSonReader(jsonFile);
 ```
 
-After creating the reader, you call read. If the JSON file or string was able to be parsed, it will return a JSonObject that holds all the data, otherwise, it will be null.
+After creating the reader, you either call readObject or readArray. This is because EasyJSON supports JSON files that only hold items in a JSON Array. If you call the wrong one it will let you know. If the JSON file or string was able to be parsed, it will populate the data, otherwise, it will be empty.
 
 ```java
 JSonReader reader = new JSonReader(jsonFile);
-JSonObject json = reader.read();
+JSonObject json = reader.readObject();
 ```
 
 From there, a JSonObject is a HashMap with its keys being strings and its values being [JSonValues](https://github.com/Z-Doctor/EasyJSON/How-to-Use#JSonValues).
+
+A JSonArray is an ArrayList with each value being and JSonValue.
 
 And that's all. No need to look iterate through the JSON, EasyJSON parses the data itself.
 
