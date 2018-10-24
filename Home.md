@@ -9,7 +9,7 @@ Welcome to the EasyJSON wiki!
 
 # How to Use
 
-There are several JSON based classes, but the one that you will need to use EasyJSON is zdoctor.commons.json.JSonReader. To start you would create a new instance of JSonReader. A JSonReader needs either a file (assumed to be text in a JSON format) or a string (in the JSON format).
+There are several JSON based classes, but the one that you will need to use EasyJSON is zdoctor.commons.json.JSonReader. To start you would create a new instance of JSonReader. A JSonReader needs either a file or the file name (assumed to be text in a JSON format) or a string (in the JSON format) called with the function fromString.
 
 ```java
 JSonReader reader = new JSonReader(jsonFile);
